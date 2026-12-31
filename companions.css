@@ -1,0 +1,21 @@
+.companions {display:none;pointer-events:none;position:fixed;inset:0;z-index:135}
+body:has(#gate) .companions,
+body:has(#intro.watch:not(.hidden) #film:not([hidden])) .companions,
+body:has(#stack:not([hidden])) .companions {display:block}
+.toy {position:absolute;bottom:max(12px, env(safe-area-inset-bottom));margin:0;display:grid;justify-items:center;gap:2px}
+.cherries {left:clamp(8px,3vw,48px)}
+.cucumber {right:clamp(8px,3vw,48px)}
+.toy img {width:clamp(55px,7.5vw,98px);height:clamp(55px,7.5vw,98px);object-fit:contain;filter:drop-shadow(0 5px 4px #40132145);animation:toy-bob 3.6s ease-in-out infinite;transform-origin:50% 95%}
+.cucumber img {animation-delay:-1.7s}
+.toy figcaption {background:#fff5df;border:1px solid #b87d71;border-radius:14px;padding:2px 9px;color:#69232f;box-shadow:0 2px 3px #48172922;font:700 clamp(10px,1.1vw,13px)/1.4 Georgia,serif}
+@keyframes toy-bob {0%,100% {transform:translateY(0) rotate(-3deg)} 50% {transform:translateY(-4px) rotate(3deg)}}
+@media(prefers-reduced-motion:reduce){.toy img{animation:none}}
+@media(max-width:650px),(max-height:570px){
+body:has(#intro.watch #film:not([hidden])) .toy{bottom:calc(max(15px, env(safe-area-inset-bottom)) + 45px)}
+.cherries{left:5px}.cucumber{right:5px}
+.toy img{width:48px;height:48px}.toy figcaption{padding:1px 5px}
+}
+@media(min-width:651px) and (min-height:571px){
+#intro.watch:has(#film:not([hidden])) #hold{left:calc(50% - 140px)}
+#intro.watch:has(#film:not([hidden])) #skip{left:50%;right:auto}
+}

@@ -1,0 +1,27 @@
+#gate,#stack{position:fixed;inset:0;z-index:130;display:grid;overflow:auto;place-items:center;padding:34px 0;color:#781c29;text-align:center;font:20px Georgia;background-color:#fff4e2;background-image:repeating-linear-gradient(90deg,#b4142e75 0 22px,transparent 22px 44px),repeating-linear-gradient(#b4142e82 0 22px,transparent 22px 44px);background-blend-mode:multiply;isolation:isolate}
+#gate [hidden],#stack[hidden],#gift[hidden],#intro video[hidden]{display:none!important}
+.post,.wish{position:relative;background:#fffaf1;border:3px solid #9d1f32;border-radius:28px;width:min(86vw,520px);box-shadow:0 12px 0 #7b1b2e26,0 25px 55px #54132142;padding:clamp(18px,4vh,40px) 14px 25px}
+.post:before,.wish:before{content:'';position:absolute;inset:8px;pointer-events:none;border:1.5px dashed #d99890;border-radius:20px}
+.arch,.ted{display:block;margin:auto;width:min(100%,420px);font-family:Georgia}
+.ted{width:min(55%,31svh);margin:-3% auto 1%}
+.nod,.blink,.offer,.lift{transform-box:fill-box;transform-origin:center;animation:nod 2.6s ease-in-out infinite alternate}
+.blink{animation:blink 3s infinite}.offer{animation:offer 1s ease infinite alternate}.lift{animation:lift 2s infinite}
+@keyframes nod{from{transform:rotate(-6deg)}to{transform:rotate(7deg)}}@keyframes blink{46%,54%{transform:scaleY(1)}50%{transform:scaleY(.08)}}@keyframes offer{to{transform:translateY(-6px) scale(1.1)}}@keyframes lift{0%{opacity:0}40%{opacity:1}100%{opacity:0;transform:translateY(-30px)}}
+#ask{font:700 clamp(23px,5vw,31px) Georgia;letter-spacing:-.03em;margin:8px 0 21px;color:inherit}
+#gate button,#stack button,#entry input,#againEye{border:1px solid #78242b;border-radius:14px;padding:12px 21px;font:700 18px Georgia;min-width:100px;margin:4px;color:#fff9ed;background:#ae233c;box-shadow:0 4px #711825;transition:transform .23s,scale .25s}
+#gate #nope,#entry input{background:#fff6e8;color:#872636}#entry input{width:60%;max-width:220px;font:16px system-ui;padding:13px 8px;text-align:center}#entry button{min-width:0}
+#gate small{display:block;margin-top:28px;font:23px Hand}#status{font:16px/1.4 Georgia;max-width:280px;margin:12px auto 0}
+#intro.watch video{display:block;position:fixed;inset:0;z-index:3;object-fit:contain;width:100%;height:100%;background:black;mask-image:none;padding:7svh 0}
+#intro.watch .skip,#hold{display:block;position:fixed;bottom:1svh;z-index:10;background:#210d1580;border-radius:22px;border:0;color:white;font:14px system-ui;padding:10px 17px}#hold{left:16px}#intro:not(.watch) #hold,#intro:not(.watch) video{display:none}
+#stack{background-color:#fde4de;background-size:30px 30px;background-image:radial-gradient(#dc817a66 1.6px,transparent 2px)}
+.wish{width:min(82vw,385px);padding:35px 18px;animation:deal .55s ease both}
+#stack:before,#stack:after{content:'';position:absolute;width:min(82vw,385px);height:min(69svh,430px);z-index:-1;border:2px solid #af3e50;border-radius:22px;background:#fdb7bf;transform:rotate(-8deg);box-shadow:0 8px 30px #96343835}
+#stack:after{background:#ffdea0;transform:rotate(6deg)}
+.wish img{width:min(50vw,24svh,204px);height:min(50vw,24svh,204px);object-fit:cover;border-radius:50%;border:5px double #b63851;margin:19px auto;animation:nod 3s infinite alternate}
+.wish h2{color:inherit;font:700 clamp(27px,6vw,39px)/1.06 Georgia;margin:15px auto;letter-spacing:-.045em}.wish b{display:block;font:italic bold clamp(66px,16vw,108px)/1 Georgia;color:#be2746;animation:offer 1.2s infinite alternate}
+.wish small{letter-spacing:.2em;font:12px system-ui}.wish p{margin:15px 0;font:26px/1.1 Hand}
+@keyframes deal{from{transform:translateY(45px) rotate(-10deg);opacity:0}}
+@media(prefers-reduced-motion:reduce){#gate *,#stack *{animation:none!important}}
+#gate #entry,#gate #status{background:transparent;border:none;box-shadow:none;backdrop-filter:none}
+#new-year-voice{box-sizing:border-box;width:min(100%,640px);margin:24px auto 36px;padding:clamp(22px,5vw,38px);border:1px solid #bb838c;border-radius:20px;background:#fff8ec;color:#71263d;text-align:center;box-shadow:0 8px 24px #74223a1a;scroll-margin-top:6rem}
+#new-year-voice p{font:600 11px system-ui;letter-spacing:.13em}#new-year-voice h2{font:italic clamp(28px,6vw,42px)/1.1 Georgia;margin:12px 0 22px}#new-year-voice audio{display:block;width:100%}

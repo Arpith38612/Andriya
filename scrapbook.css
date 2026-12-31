@@ -1,0 +1,59 @@
+:root{--jam:#92254d;--berry:#5f263b;--sheet:repeating-linear-gradient(0deg,transparent 0 19px,#ef96a82b 19px 38px),repeating-linear-gradient(90deg,transparent 0 19px,#ef96a82b 19px 38px),#ffedf0;--accent:var(--jam)}
+#petals,.garden #stage,.garden .endbar{display:none}
+.intro.garden{background:radial-gradient(ellipse at 69% 42%,#47112c,#1b0715 52%,#0e0610);padding:0 5vw}
+.intro:not(.watch):before{display:none}
+.garden #petals{min-height:78svh;display:flex;max-width:1120px;margin:auto;align-items:center;justify-content:center;text-align:center}
+.bloomText{width:46%;z-index:1}.bloomText h2{font:clamp(52px,6vw,90px)/.92 Book;margin:22px auto;color:#fff6ed;letter-spacing:-.04em}
+.bloomText i{color:#ffa5c5}.bloomText p{font:22px/1.2 Hand;max-width:330px;margin:auto}.bloomText small{font:11px system-ui;letter-spacing:.23em;color:#ffc7da}
+#bud,#translate{background:none;color:#ffcbdb;border:none;display:block}
+#bud{width:54%;position:relative}#bud canvas{position:static;z-index:auto;height:auto;aspect-ratio:9/10;width:100%;display:block;filter:drop-shadow(0 0 14px #f825672a);pointer-events:none}
+#bud span{font:19px Hand}#translate{margin:23px auto;padding:12px 4px;border-block:1px solid #f696b53d;min-width:70%}
+#translate strong{display:block;font:400 21px Georgia,serif;color:#fff2ea;margin:0 auto 8px}#translate span{font:11px system-ui;letter-spacing:.15em;text-transform:uppercase}
+#forward{background:#ffd9e5;color:#631e39;border:none;padding:16px 25px;border-radius:36px;font-weight:600}
+.intro:not(.watch):not(.garden),#gift #letter,#gift #gifts{background:var(--sheet);color:var(--berry)}
+.intro:not(.watch):not(.garden) .mast,.intro:not(.watch):not(.garden) .mast button,.intro .endbar button,#backScene,#gift #words h1,#gift #words p,#gift #wipe h2,#gift #letters button,#gift #reply{color:var(--berry);text-shadow:none}
+#gift #words p{color:#65364b!important}#gift #wipe .eyebrow,#gift #words small,#gift #words h1 i,#gift .greeting i,#gift .greeting span,#gift #gifts i,#gift #gifts .eyebrow,#gift .question i,#gift .letter-next,#gift .section-head i{color:var(--jam)}
+#gift .pair span{color:#df476f;text-shadow:1px 2px white}
+#gift .pair figure,#gift #wipe div,#gift .polaroid,#gift .memory-card{background:#fffef9;box-shadow:0 2px 3px #78442b1a,0 12px 23px #7b303627;border-radius:3px}
+#gift .pair figure:before,#wipe div:after,#gift .memory-card:nth-child(3n+1):before{content:'';position:absolute;width:36%;height:24px;background:repeating-linear-gradient(70deg,#f4d69eb5 0 5px,#ffe0b6d6 5px 9px);top:-11px;left:32%;transform:rotate(-5deg);z-index:2;pointer-events:none}
+#gift #wipe div{border:12px solid white;border-bottom-width:35px;margin-top:10px}
+#gift #wipe div:before,.greeting:before,#gifts .wrap:before,.question .wrap:before{content:'';display:block;background:url(ribbon.svg) center/contain no-repeat;width:120px;height:75px;margin:0 auto 15px}
+#gift #wipe div:before{position:absolute;right:-42px;top:-40px;z-index:3;transform:rotate(19deg);pointer-events:none}
+#gift #clear,#gift #advance,#gift #continuePage,#gift #choice #yes,#gift #againRose,#gift .music,#gift #board,#gift #souvenir button,#gift #souvenir a{background:var(--jam);color:white;box-shadow:0 4px 0 #5e2134,0 10px 19px #a32c5017;border:0}
+#gift #track i{background:#e5b1b8;height:4px;border-radius:5px}#gift #track .lit{background:var(--jam)}
+#gift .quickFly,#gift .intro:not(.watch):not(.garden) #silent{background:#fff9ef;box-shadow:0 2px 5px #85254a18;padding:9px 12px;border-radius:28px}
+#gift .site{background:#fff9f1;color:var(--berry)}
+#gift .site-header{background:#fffaf3f5;box-shadow:0 3px 14px #87264010;border:0;border-bottom:1px solid #e8c1bf;color:var(--berry)}
+#gift .site-header a,#gift .monogram span{color:var(--jam)}#gift .site-header .goldlink{font-weight:700}
+#gift .timeline .special{background:#ffe3e5;color:var(--berry);border:1px dashed #c88489}
+#gift .special :is(p,h3,time){color:var(--berry)}
+#gift .distance{background:#fce1e5;border:1px dashed #ce878a;border-radius:20px}
+#gift .greeting{background:#fffaf2;padding:32px 16px 42px;box-shadow:0 9px 25px #ab52522b;outline:1px dashed #dfa2a3;outline-offset:-12px;border-radius:48% 48% 8px 8px/16% 16% 8px 8px;margin:0 auto 35px;max-width:660px}
+#gift .greeting p{color:#8a485f;font:25px Hand}#gift .greeting h2{font-size:clamp(45px,6vw,82px);color:var(--berry)}
+#gift .reader,#gift .reader option{background:#8d2e4b;color:white}
+#gift .reader :is(button,select){color:white}
+#gift .paper{box-shadow:0 8px 22px #85353020;background:linear-gradient(90deg,#ffecec88,transparent 8%),#fffdf6;border:1px solid #ecd3c6}
+#gift .album{gap:38px 24px;padding:24px 0}#gift .memory-card{position:relative;transform:rotate(-1.6deg);border:1px solid #eadcce;overflow:visible}
+#gift .memory-card:nth-child(even){transform:rotate(1.8deg)}
+#gift .memory-card:hover{transform:rotate(0) translateY(-7px)}#gift .memory-caption{font:23px/1.05 Hand;color:#652f42}
+#gift #letters{gap:42px 22px;margin-top:65px}#gift #letters span{background:linear-gradient(35deg,#ee9fad 49%,transparent 50%),linear-gradient(-35deg,#f9bac3 49%,#dc8097 50%);box-shadow:0 7px 12px #83254b33}
+#gift #letters button:nth-child(even) span{filter:hue-rotate(30deg);transform:rotate(4deg)}#gift #letters span:before{background:#ffd7df}#gift #letters span:after{color:white}
+#gift #boarding{background:linear-gradient(#fff9f0,#f5d9e8 63%,#ffeef1);color:var(--berry)}
+#gift #boarding :is(.eyebrow,h2 i,.credit,#arrive,#visit,.departure>p){color:var(--jam)}
+#gift .departure{max-width:1050px;text-align:center}
+#gift .pass{background:#fffcf3;color:var(--berry);border:1px solid #dba0a6;box-shadow:0 12px 23px #67334725}
+#gift .pass>div:first-child{background:#97334e;color:white}#gift .pass>div:last-child{border-top:1px dashed #b85c6c}
+#gift .cinema{max-width:min(560px,68svh);margin:auto;border:9px solid #fffdf7;border-radius:8px;box-shadow:0 11px 27px #59163233;scroll-margin:14svh}
+#gift #journey{aspect-ratio:1}#gift #captionFly{top:9px;bottom:auto;left:10px;font:13px system-ui;max-width:92%;width:max-content;border-radius:16px;color:white;background:#321c37ab}
+#gift #souvenir{background:#fff9ef;color:var(--berry);box-shadow:0 8px 21px #aa587722;border:1px dashed #c67788}
+#gift #ticket{background:linear-gradient(120deg,#f1bd84,#ffefd4,#f3c08a);box-shadow:0 6px 22px #59284a22}
+#gift .question{background:radial-gradient(#edbfbc 1px,transparent 1.3px) 0 0/18px 18px,#fff8f2;color:var(--berry);text-align:center}#gift .question .wrap{padding-top:60px}
+#gift #choice #no{color:var(--jam);border-color:var(--jam)}
+#gift .closing{background:#5f2036}#gift .closing-img img{object-position:50% 31%}#gift footer{background:#461326}
+@media(max-width:760px){
+.garden #petals{flex-direction:column-reverse;gap:10px;padding-bottom:26px}.bloomText{width:100%}.bloomText h2{font-size:42px;margin:10px auto}.bloomText h2 br{display:none}.bloomText p{font-size:19px}
+#bud{width:min(88vw,37svh)}#bud span{font-size:16px}#translate{margin:10px auto}#translate strong{font-size:18px}
+#gift .album{gap:24px 13px}#gift .memory-caption{font-size:18px}#gift .pair figure:before{height:15px}#gift #wipe div{width:min(73vw,44svh)}
+#gift #track i{width:8px}#gift .endbar{gap:4px}#gift .endbar button{font-size:12px}#gift .site-header nav{gap:8px;font-size:12px}
+#gift .pass div{font-size:10px}#gift .pass .routeLine strong{font-size:31px}#gift #captionFly{font-size:11px}
+}
